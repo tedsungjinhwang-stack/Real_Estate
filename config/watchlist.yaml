@@ -19,14 +19,6 @@ defaults:
   areas: []
 
 complexes:
-  - name: 상계주공9단지
-    gu: 노원구
-    dong: 상계동
-    households: null
-    added: 2026-12-02
-    ref: {source: 홈크루즈 2026-11, area: "62㎡", price: "6억 9,500", deals_6m: 81, commute: "강남역 52분"}
-    ids: {}
-
   - name: 금천현대
     gu: 금천구
     dong: null
@@ -67,14 +59,6 @@ complexes:
     added: 2026-12-02
     ref: {source: 홈크루즈 2026-11, area: "115㎡", price: "8억 4,250", deals_6m: 77, commute: "광화문 49분"}
     research: "59㎡ 실거래 6.8~7.1억, 호가 6.7억·7.8억, 정릉초 2분"
-    ids: {}
-
-  - name: 상계주공4단지
-    gu: 노원구
-    dong: 상계동
-    households: null
-    added: 2026-12-02
-    ref: {source: 홈크루즈 2026-11, area: "84㎡", price: "8억 7,600", deals_6m: 62, commute: "강남역 54분"}
     ids: {}
 
   - name: 신림현대
@@ -380,15 +364,6 @@ complexes:
     households: 1370
     added: 2026-12-02
     research: "2011년 준공. 59㎡ 실거래 9.4~9.55억(2026-07, 2026-11). 솔샘역(우이신설선) 7분"
-    ids: {}
-
-  - name: 노원센트럴푸르지오
-    aliases: [노원 센트럴푸르지오]
-    gu: 노원구
-    dong: 상계동
-    households: 810
-    added: 2026-12-02
-    research: "2021년 준공. 59㎡ 실거래 10.3억(2026-10-24). 상계역(4호선) 8분"
     ids: {}
 
   - name: e편한세상화랑대
