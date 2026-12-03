@@ -1,0 +1,4 @@
+{"response": {"header": {"resultCode": "00", "resultMsg": "NORMAL SERVICE."},
+ "body": {"item": {"kaptCode": "A13579006", "kaptName": "석관두산", "kaptdaCnt": "1998", "kaptDongCnt": "21",
+  "kaptUsedate": "19981201", "kaptAddr": "서울특별시 성북구 석관동 ...", "doroJuso": "서울특별시 성북구 ...",
+  "codeSaleNm": "분양", "codeHeatNm": "개별난방"}}}}

@@ -1,0 +1,33 @@
+# 공공데이터포털(data.go.kr) API 설정. 비밀값이 아니라서 저장소에 둔다.
+# 인증키는 여기 넣지 않는다. GitHub Secrets 또는 로컬 .env 의 DATA_GO_KR_KEY 로 넣는다.
+#
+# 세 API 모두 같은 계정의 "일반 인증키" 하나로 호출한다. 개발계정 활용기간: 2026-12-03 ~ 2028-12-03.
+
+molit_apt_trade:
+  name: 국토교통부_아파트 매매 실거래가 상세 자료
+  url: https://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev
+  format: xml
+  # LAWD_CD: 시군구코드 5자리, DEAL_YMD: 계약년월 YYYYMM
+  params: [LAWD_CD, DEAL_YMD, pageNo, numOfRows]
+
+molit_apt_rent:
+  name: 국토교통부_아파트 전월세 실거래가 자료
+  url: https://apis.data.go.kr/1613000/RTMSDataSvcAptRent/getRTMSDataSvcAptRent
+  format: xml
+  params: [LAWD_CD, DEAL_YMD, pageNo, numOfRows]
+
+kapt_basic:
+  name: 국토교통부_공동주택 기본 정보제공 서비스
+  url: https://apis.data.go.kr/1613000/AptBasisInfoServiceV5/getAphusBassInfoV5
+  format: json
+  # kaptCode(단지코드)가 있어야 조회된다. 이름으로는 찾을 수 없다.
+  # 단지코드는 watchlist.yaml 의 ids.kapt_code 에 넣는다.
+  params: [kaptCode]
+
+# 해외 IP 요청을 끊는 호스트. KR_PROXY 가 설정돼 있으면 이 호스트로 가는 요청에만 프록시를 쓴다.
+# 2026-12-03 확인: 이 작업 환경(해외 IP)에서 위 세 API는 연결이 끊겼다.
+kr_only_hosts:
+  - apis.data.go.kr
+  - www.courtauction.go.kr
+  - new.land.naver.com
+  - fin.land.naver.com

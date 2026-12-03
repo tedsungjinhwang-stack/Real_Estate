@@ -1,0 +1,22 @@
+[project]
+name = "realestate"
+version = "0.1.0"
+description = "서울 경·공매와 지정 단지를 감시해 텔레그램으로 매일 브리핑하는 파이프라인"
+requires-python = ">=3.11"
+dependencies = [
+  "httpx>=0.27",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["realestate*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

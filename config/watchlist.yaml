@@ -21,15 +21,16 @@ defaults:
 complexes:
   - name: 금천현대
     gu: 금천구
-    dong: null
+    dong: 독산동
     households: null
     added: 2026-12-02
     ref: {source: 홈크루즈 2026-11, area: "85㎡", price: "7억 4,533", deals_6m: 31, commute: "여의도역 30분"}
     ids: {}
 
   - name: 건영3차
+    aliases: [LIG대학마을, "LIG대학마을(건영아파트3차)"]
     gu: 관악구
-    dong: null
+    dong: 신림동
     households: null
     added: 2026-12-02
     ref: {source: 홈크루즈 2026-11, area: "85㎡", price: "7억 7,000", deals_6m: 30, commute: "여의도역 28분"}
@@ -46,7 +47,7 @@ complexes:
 
   - name: 벽산라이브파크
     gu: 강북구
-    dong: null
+    dong: 미아동
     households: null
     added: 2026-12-02
     ref: {source: 홈크루즈 2026-11, area: "115㎡", price: "7억 7,500", deals_6m: 50, commute: "광화문 41분"}
@@ -233,6 +234,7 @@ complexes:
     ids: {}
 
   - name: 홍은현대
+    aliases: ["현대(1,2차)"]
     gu: 서대문구
     dong: 홍은동
     households: 610
@@ -274,6 +276,7 @@ complexes:
     ids: {}
 
   - name: 연희대우
+    aliases: [대우푸르지오]
     gu: 서대문구
     dong: 연희동
     households: 562
