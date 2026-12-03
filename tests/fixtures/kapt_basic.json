@@ -1,4 +1,26 @@
-{"response": {"header": {"resultCode": "00", "resultMsg": "NORMAL SERVICE."},
- "body": {"item": {"kaptCode": "A13579006", "kaptName": "석관두산", "kaptdaCnt": "1998", "kaptDongCnt": "21",
-  "kaptUsedate": "19981201", "kaptAddr": "서울특별시 성북구 석관동 ...", "doroJuso": "서울특별시 성북구 ...",
-  "codeSaleNm": "분양", "codeHeatNm": "개별난방"}}}}
+{
+ "response": {
+  "header": {
+   "resultCode": "00",
+   "resultMsg": "NORMAL SERVICE."
+  },
+  "body": {
+   "item": {
+    "kaptCode": "A13579006",
+    "kaptName": "석관두산",
+    "kaptdaCnt": 1998.0,
+    "kaptDongCnt": "21",
+    "kaptUsedate": "19981201",
+    "kaptAddr": "서울특별시 성북구 석관동 ...",
+    "doroJuso": "서울특별시 성북구 ...",
+    "codeSaleNm": "분양",
+    "codeHeatNm": "개별난방",
+    "kaptMparea60": 576.0,
+    "kaptMparea85": 648.0,
+    "kaptMparea135": 361.0,
+    "kaptMparea136": 0.0,
+    "hoCnt": 1998
+   }
+  }
+ }
+}

@@ -24,12 +24,19 @@ class KaptBasic:
     road_address: str | None
     sale_type: str | None  # 분양형태 (분양/임대/혼합 등)
     heating: str | None
+    units_60: int | None  # 전용 60㎡ 이하 세대수 (kaptMparea60)
+    units_85: int | None  # 60~85㎡ 세대수 (kaptMparea85)
+    units_135: int | None  # 85~135㎡ 세대수 (kaptMparea135)
+    units_136: int | None  # 135㎡ 초과 세대수 (kaptMparea136)
     raw: dict[str, Any]
 
 
 def _int(value: Any) -> int | None:
+    """'1,585', 1585, 1585.0, '1585.0' 을 모두 1585 로 읽는다."""
+    if value in (None, ""):
+        return None
     try:
-        return int(str(value).replace(",", "").strip()) if value not in (None, "") else None
+        return int(float(str(value).replace(",", "").strip()))
     except ValueError:
         return None
 
@@ -53,6 +60,10 @@ def parse_basic(data: dict, kapt_code: str) -> KaptBasic:
         road_address=item.get("doroJuso"),
         sale_type=item.get("codeSaleNm"),
         heating=item.get("codeHeatNm"),
+        units_60=_int(item.get("kaptMparea60")),
+        units_85=_int(item.get("kaptMparea85")),
+        units_135=_int(item.get("kaptMparea135")),
+        units_136=_int(item.get("kaptMparea136")),
         raw=item,
     )
 

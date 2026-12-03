@@ -22,7 +22,7 @@ complexes:
   - name: 금천현대
     gu: 금천구
     dong: 독산동
-    households: null
+    households: 996  # 민간 사이트(리치고 등) 기준, 2002년 9월 입주. 단지코드를 찾으면 공식 API로 확인
     added: 2026-12-02
     ref: {source: 홈크루즈 2026-11, area: "85㎡", price: "7억 4,533", deals_6m: 31, commute: "여의도역 30분"}
     ids: {}
@@ -31,7 +31,7 @@ complexes:
     aliases: [LIG대학마을, "LIG대학마을(건영아파트3차)"]
     gu: 관악구
     dong: 신림동
-    households: null
+    households: 783  # 당근부동산 기준, 1996년 입주. 단지코드를 찾으면 공식 API로 확인
     added: 2026-12-02
     ref: {source: 홈크루즈 2026-11, area: "85㎡", price: "7억 7,000", deals_6m: 30, commute: "여의도역 28분"}
     ids: {}
@@ -48,10 +48,10 @@ complexes:
   - name: 벽산라이브파크
     gu: 강북구
     dong: 미아동
-    households: null
+    households: 1585  # 공동주택 기본정보 API 확인(2026-12-03). 2004년 8월 사용승인, 60㎡ 이하 576세대
     added: 2026-12-02
     ref: {source: 홈크루즈 2026-11, area: "115㎡", price: "7억 7,500", deals_6m: 50, commute: "광화문 41분"}
-    ids: {}
+    ids: {kapt_code: A14272305}
 
   - name: 정릉풍림아이원
     gu: 성북구

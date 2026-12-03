@@ -83,6 +83,7 @@ def test_kapt_basic():
     data = json.loads((FIX / "kapt_basic.json").read_text(encoding="utf-8"))
     b = parse_basic(data, "A13579006")
     assert b.households == 1998 and b.name == "석관두산" and b.sale_type == "분양"
+    assert (b.units_60, b.units_85, b.units_135, b.units_136) == (576, 648, 361, 0)
 
     transport = httpx.MockTransport(lambda r: httpx.Response(200, json=data))
     with HttpClient(transport=transport) as http:
